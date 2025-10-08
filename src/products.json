@@ -1,0 +1,15 @@
+[
+    {
+        "id": 1,
+        "name": "bigCoffee",
+        "price": 10,
+        "description": "Big Yummy cofefe"
+    },
+
+    {
+        "id": 2,
+        "name": "ChocolateCake",
+        "price": 20,
+        "description": "super god chocolate cace"
+    }
+]
